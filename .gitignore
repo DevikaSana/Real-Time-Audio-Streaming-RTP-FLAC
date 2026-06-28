@@ -1,0 +1,25 @@
+# Generated PCM frames
+frames/
+
+# Audio files
+*.pcm
+*.wav
+*.flac
+
+# Decoded output
+decoded.pcm
+
+# Compiled executables
+client/client
+server/server
+sender/splitter
+
+# Object files
+*.o
+*.out
+
+# Log files
+*.log
+
+# Temporary files
+*~
