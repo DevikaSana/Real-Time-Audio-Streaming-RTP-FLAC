@@ -4,6 +4,7 @@ frames/
 # Audio files
 *.pcm
 *.wav
+!sample_audio/audio.wav
 *.flac
 
 # Decoded output
